@@ -1,0 +1,5 @@
+PassengerEnabled on
+PassengerAppRoot /home/u123456789/public_html
+PassengerAppType wsgi
+PassengerStartupFile passenger_wsgi.py
+PassengerPython /home/u123456789/virtualenv/app/3.10/bin/python

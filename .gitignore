@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# Output & Uploads
+output/
+uploads/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Audio test files
+*.wav
+*.mp3
+*.ogg
+*.flac
